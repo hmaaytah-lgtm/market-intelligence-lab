@@ -59,3 +59,5 @@ recorded_at_utc,symbol,price_date,close_usd,p_up_5d,status,data_source
 2026-12-12T12:19:30+00:00,SPY,2026-12-11,705.29,0.671536,فرصة للمراقبة فقط,Yahoo Finance via yfinance
 2026-12-15T16:47:26+00:00,GLD,2026-12-15,338.49,0.463969,انتظار,Yahoo Finance via yfinance
 2026-12-15T16:47:30+00:00,SPY,2026-12-15,694.4,0.68749,فرصة للمراقبة فقط,Yahoo Finance via yfinance
+2026-12-16T10:12:09+00:00,GLD,2026-12-14,335.36,0.491097,انتظار,Yahoo Finance via yfinance
+2026-12-16T10:12:11+00:00,SPY,2026-12-14,697.43,0.684067,فرصة للمراقبة فقط,Yahoo Finance via yfinance
